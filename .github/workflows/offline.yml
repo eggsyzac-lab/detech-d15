@@ -25,3 +25,11 @@ jobs:
       - run: python -B reviews/physics/check.py
       - run: python -B -m d15 simulate --config configs/mixed.json --seed 42 --out build/example
       - run: python -B studies/supervise.py --bundle build/example --out build/supervisor
+      - run: python -B -m phase2 --check
+      - run: python -B phase2/validation/freeze.py
+      - run: python -B -m unittest discover -s phase2/tests -v
+      - run: python -B -m phase2.evidence
+      - run: python -B -m phase2.regression
+      - run: python -B phase2/physics/idle.py
+      - run: python -B -m phase2.extension.audit
+      - run: python -B -m phase2.extension.replay

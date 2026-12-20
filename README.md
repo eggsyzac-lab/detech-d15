@@ -4,6 +4,31 @@
 
 **Can background AI use spare memory bandwidth without delaying the foreground?**
 
+## D15-02 · Dispatch budgets and AI progress
+
+**20 December 2026 · Synthetic simulation and verified circuit arithmetic.** The new controller checks both clients before each transfer and tracks each AI job separately. On ten fresh mixed and rendering traces, D15-02 eliminated the modeled 1 ms overruns and long AI service gaps. A separate rolling allocator corrected partial-service failures on noisy workloads.
+
+| Primary comparison | D15-01 | D15-02 |
+|---|---:|---:|
+| Milliseconds over the 15 W budget | 149 | 0 |
+| Individual AI gaps of at least 100 ms | 85 | 0 |
+| Missed foreground deadlines out of 450 | 3 | 0 |
+| AI jobs finished within the first second out of 200 | 162 | 167 |
+
+First-second AI traffic rose **1.75%** and AI credits per rail joule rose **1.31%** in aggregate. Energy through completion fell 0.24%. At equal elapsed time with 5.5 W idle, D15-02 used 1.369 mJ more across ten runs. Physical power, battery life and application performance are unmeasured.
+
+[Findings and limits](phase2/FINAL.md) · [Run locally](phase2/RUN.md) · [Independent audit](phase2/validation/VALIDATION.md) · [Raw archive](results/phase2/validation/D15-02-raw.zip) · [Rolling fix](phase2/extension/ROLLING.md) · [Circuit proof](phase2/rtl/README.md)
+
+![Maximum AI wait by primary trace with service and energy changes](figures/d15-02.svg)
+
+```text
+python -B -m phase2 --scenario render --seed 42 --policy rolling --out build/rolling
+python -B -m unittest discover -s phase2/tests -v
+python -B -m phase2.evidence
+```
+
+## D15-01 · Historical baseline
+
 D15-01 is an experimental admission controller for a proposed 15 W laptop processor. This repository contains a working Python model, SystemVerilog circuit and independently checked synthetic replays. The CPU, GPU, AI engine and cooling assembly remain proposals.
 
 **Decision on 20 December 2026 · Continue research. Withhold an overall pass.** D15 cleared all four numerical criteria against fixed 25% sharing on ten primary traces. A simpler policy tied the mixed results. The original monitor missed individual AI stalls, and simulated rail demand exceeded the target.
@@ -52,7 +77,7 @@ The [first public CI run](https://github.com/eggsyzac-lab/detech-d15/actions/run
 
 For optional circuit checks run `python -B rtl/check.py`. Install Icarus Verilog and Yosys separately. Check the log for skipped tools. On the local research host all 20 supplied vectors passed, 10,325 clock edges matched and one registered transition passed bounded formal checks. [HDL evidence](results/hdl/README.md) includes synthesis counts and limits.
 
-## Next experiment
+## Proposed follow-up from D15-01
 
 Compare the deadline policy with floor-only and fixed share that reclaims idle bandwidth, applying the same measured power constraints to each. Split each frame into several arrivals, test finer service timing and monitor each job. Use fresh seeds. The [exploratory guard](reviews/EXPERIMENTS.md) prevented overshoots on its tested development inputs at a cost in AI service and drain time.
 

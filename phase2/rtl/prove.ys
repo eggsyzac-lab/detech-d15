@@ -1,0 +1,5 @@
+read_verilog -formal -sv phase2/rtl/d15_spend.sv phase2/rtl/prove.sv
+prep -top prove_spend -flatten
+chformal -lower
+opt
+sat -verify -prove-asserts -timeout 120 -show-ports

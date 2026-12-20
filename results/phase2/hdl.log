@@ -1,0 +1,46 @@
+Icarus Verilog 13.0 / VVP
+PASS 100556 dispatch transactions
+phase2/rtl/tb.sv:25: $finish called at 100556 (1s)
+
+Yosys 0.72 / prove.ys (excerpt)
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 42 cells to SAT database.
+Import proof for assert: $phase2/rtl/prove.sv:12$logic_and$22_Y when 1'1.
+Import proof for assert: $phase2/rtl/prove.sv:13$le$24_Y when 1'1.
+Import proof for assert: $phase2/rtl/prove.sv:14$le$26_Y when 1'1.
+Import proof for assert: $phase2/rtl/prove.sv:15$eq$29_Y when 1'1.
+Import proof for assert: $phase2/rtl/prove.sv:18$logic_or$36_Y when 1'1.
+Import proof for assert: $phase2/rtl/prove.sv:19$logic_or$43_Y when 1'1.
+Import show expression: \ai_request
+Import show expression: \available
+Import show expression: \fg_request
+Import show expression: \room
+
+Solving problem with 5844 variables and 16898 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+Yosys 0.72 / synth.ys (excerpt)
+3. Executing CHECK pass (checking for obvious problems).
+Checking module d15_spend...
+Found and reported 0 problems.
+
+4. Printing statistics.
+
+=== d15_spend ===
+
+        +----------Local Count, excluding submodules.
+        |
+      359 wires
+     2320 wire bits
+       13 public wires
+      198 public wire bits
+        7 ports
+       97 port bits
+     1430 cells
+      600   $_AND_
+       52   $_MUX_
+       85   $_NOT_
+      249   $_OR_
+      444   $_XOR_

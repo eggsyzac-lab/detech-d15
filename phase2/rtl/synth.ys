@@ -1,0 +1,4 @@
+read_verilog -sv phase2/rtl/d15_spend.sv
+synth -top d15_spend -noabc
+check -assert
+stat
