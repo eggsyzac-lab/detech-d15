@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="810" viewBox="0 0 1080 810" role="img" font-family="Arial, sans-serif">
+<title>AI service and deadline misses across fifteen held-out synthetic traces</title>
+<desc>D15 and floor-only have identical mixed AI service. Relative to fixed, D15 has one extra miss on noisy seed 279523. All ten primary runs have rail overruns.</desc>
+<rect width="1080" height="810" fill="#f7faf7"/>
+<text x="36" y="40" fill="#00735e" font-size="15" font-weight="700" text-anchor="start">DETECH    /    D15-01     +     HELD-OUT SIMULATION</text>
+<text x="36" y="85" fill="#122d31" font-size="33" font-weight="700" text-anchor="start">AI service rose sharply against fixed share</text>
+<text x="36" y="117" fill="#122d31" font-size="20" font-weight="400" text-anchor="start">Against the simpler floor-only policy, the change was under 1% on every trace.</text>
+<text x="36" y="161" fill="#122d31" font-size="16" font-weight="700" text-anchor="start">Workload</text>
+<text x="212" y="161" fill="#122d31" font-size="16" font-weight="700" text-anchor="end">Seed</text>
+<text x="254" y="161" fill="#122d31" font-size="16" font-weight="700" text-anchor="start">AI credits in one second</text>
+<text x="751" y="161" fill="#122d31" font-size="16" font-weight="700" text-anchor="middle">D15 AI change</text>
+<text x="751" y="184" fill="#122d31" font-size="15" font-weight="400" text-anchor="middle">vs floor-only</text>
+<text x="884" y="161" fill="#122d31" font-size="16" font-weight="700" text-anchor="middle">Missed jobs</text>
+<text x="884" y="184" fill="#122d31" font-size="15" font-weight="400" text-anchor="middle">fixed / D15</text>
+<text x="1010" y="161" fill="#122d31" font-size="16" font-weight="700" text-anchor="middle">Over cap</text>
+<text x="1010" y="184" fill="#122d31" font-size="15" font-weight="400" text-anchor="middle">D15 epochs</text>
+<path d="M254 199v498" stroke="#dce6e1"/>
+<text x="254" y="185" fill="#122d31" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<path d="M334 199v498" stroke="#dce6e1"/>
+<text x="334" y="185" fill="#122d31" font-size="14" font-weight="400" text-anchor="middle">100k</text>
+<path d="M414 199v498" stroke="#dce6e1"/>
+<text x="414" y="185" fill="#122d31" font-size="14" font-weight="400" text-anchor="middle">200k</text>
+<path d="M494 199v498" stroke="#dce6e1"/>
+<text x="494" y="185" fill="#122d31" font-size="14" font-weight="400" text-anchor="middle">300k</text>
+<path d="M574 199v498" stroke="#dce6e1"/>
+<text x="574" y="185" fill="#122d31" font-size="14" font-weight="400" text-anchor="middle">400k</text>
+<path d="M654 199v498" stroke="#dce6e1"/>
+<text x="654" y="185" fill="#122d31" font-size="14" font-weight="400" text-anchor="middle">500k</text>
+<path d="M36 199H1040" stroke="#aabfb6"/>
+<text x="36" y="223" fill="#122d31" font-size="18" font-weight="700" text-anchor="start">Mixed</text>
+<text x="36" y="246" fill="#00735e" font-size="15" font-weight="400" text-anchor="start">Primary</text>
+<text x="212" y="223" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">39079</text>
+<path d="M426.88 218H610.62" stroke="#87b2b4" stroke-width="3"/>
+<rect x="421.88" y="213" width="10" height="10" fill="#315c9b"/>
+<circle cx="610.62" cy="218" r="6" fill="#00735e"/>
+<text x="751" y="223" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0.00%</text>
+<text x="884" y="223" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0  /  0</text>
+<text x="1010" y="223" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<text x="212" y="255" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">62129</text>
+<path d="M427.56 250H621.70" stroke="#87b2b4" stroke-width="3"/>
+<rect x="422.56" y="245" width="10" height="10" fill="#315c9b"/>
+<circle cx="621.70" cy="250" r="6" fill="#00735e"/>
+<text x="751" y="255" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0.00%</text>
+<text x="884" y="255" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0  /  0</text>
+<text x="1010" y="255" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">19</text>
+<text x="212" y="287" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">93323</text>
+<path d="M428.67 282H626.42" stroke="#87b2b4" stroke-width="3"/>
+<rect x="423.67" y="277" width="10" height="10" fill="#315c9b"/>
+<circle cx="626.42" cy="282" r="6" fill="#00735e"/>
+<text x="751" y="287" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0.00%</text>
+<text x="884" y="287" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0  /  0</text>
+<text x="1010" y="287" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">21</text>
+<text x="212" y="319" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">174043</text>
+<path d="M423.90 314H608.00" stroke="#87b2b4" stroke-width="3"/>
+<rect x="418.90" y="309" width="10" height="10" fill="#315c9b"/>
+<circle cx="608.00" cy="314" r="6" fill="#00735e"/>
+<text x="751" y="319" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0.00%</text>
+<text x="884" y="319" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0  /  0</text>
+<text x="1010" y="319" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">14</text>
+<text x="212" y="351" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">256423</text>
+<path d="M421.98 346H603.84" stroke="#87b2b4" stroke-width="3"/>
+<rect x="416.98" y="341" width="10" height="10" fill="#315c9b"/>
+<circle cx="603.84" cy="346" r="6" fill="#00735e"/>
+<text x="751" y="351" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0.00%</text>
+<text x="884" y="351" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0  /  0</text>
+<text x="1010" y="351" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">19</text>
+<path d="M36 371H1040" stroke="#aabfb6"/>
+<text x="36" y="395" fill="#122d31" font-size="18" font-weight="700" text-anchor="start">Render</text>
+<text x="36" y="418" fill="#00735e" font-size="15" font-weight="400" text-anchor="start">Primary</text>
+<text x="212" y="395" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">40193</text>
+<path d="M388.95 390H506.99" stroke="#87b2b4" stroke-width="3"/>
+<rect x="383.95" y="385" width="10" height="10" fill="#315c9b"/>
+<circle cx="506.99" cy="390" r="6" fill="#00735e"/>
+<text x="751" y="395" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">-0.48%</text>
+<text x="884" y="395" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0  /  0</text>
+<text x="1010" y="395" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">12</text>
+<text x="212" y="427" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">76417</text>
+<path d="M374.21 422H489.46" stroke="#87b2b4" stroke-width="3"/>
+<rect x="369.21" y="417" width="10" height="10" fill="#315c9b"/>
+<circle cx="489.46" cy="422" r="6" fill="#00735e"/>
+<text x="751" y="427" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">-0.12%</text>
+<text x="884" y="427" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">1  /  0</text>
+<text x="1010" y="427" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">9</text>
+<text x="212" y="459" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">98981</text>
+<path d="M372.11 454H472.66" stroke="#87b2b4" stroke-width="3"/>
+<rect x="367.11" y="449" width="10" height="10" fill="#315c9b"/>
+<circle cx="472.66" cy="454" r="6" fill="#00735e"/>
+<text x="751" y="459" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">-0.10%</text>
+<text x="884" y="459" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">3  /  1</text>
+<text x="1010" y="459" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">12</text>
+<text x="212" y="491" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">180179</text>
+<path d="M403.05 486H536.86" stroke="#87b2b4" stroke-width="3"/>
+<rect x="398.05" y="481" width="10" height="10" fill="#315c9b"/>
+<circle cx="536.86" cy="486" r="6" fill="#00735e"/>
+<text x="751" y="491" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">-0.35%</text>
+<text x="884" y="491" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">2  /  1</text>
+<text x="1010" y="491" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">8</text>
+<text x="212" y="523" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">267257</text>
+<path d="M371.42 518H481.95" stroke="#87b2b4" stroke-width="3"/>
+<rect x="366.42" y="513" width="10" height="10" fill="#315c9b"/>
+<circle cx="481.95" cy="518" r="6" fill="#00735e"/>
+<text x="751" y="523" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">+0.98%</text>
+<text x="884" y="523" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">2  /  0</text>
+<text x="1010" y="523" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">11</text>
+<path d="M36 543H1040" stroke="#aabfb6"/>
+<text x="36" y="567" fill="#122d31" font-size="18" font-weight="700" text-anchor="start">Noisy</text>
+<text x="36" y="590" fill="#00735e" font-size="15" font-weight="400" text-anchor="start">Stress</text>
+<text x="212" y="567" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">51817</text>
+<path d="M316.92 562H450.57" stroke="#87b2b4" stroke-width="3"/>
+<rect x="311.92" y="557" width="10" height="10" fill="#315c9b"/>
+<circle cx="450.57" cy="562" r="6" fill="#00735e"/>
+<text x="751" y="567" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">-0.19%</text>
+<text x="884" y="567" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">21  /  21</text>
+<text x="1010" y="567" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="212" y="599" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">82219</text>
+<path d="M308.71 594H416.84" stroke="#87b2b4" stroke-width="3"/>
+<rect x="303.71" y="589" width="10" height="10" fill="#315c9b"/>
+<circle cx="416.84" cy="594" r="6" fill="#00735e"/>
+<text x="751" y="599" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">-0.02%</text>
+<text x="884" y="599" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">28  /  28</text>
+<text x="1010" y="599" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="212" y="631" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">99817</text>
+<path d="M313.89 626H421.97" stroke="#87b2b4" stroke-width="3"/>
+<rect x="308.89" y="621" width="10" height="10" fill="#315c9b"/>
+<circle cx="421.97" cy="626" r="6" fill="#00735e"/>
+<text x="751" y="631" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">+0.17%</text>
+<text x="884" y="631" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">23  /  22</text>
+<text x="1010" y="631" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="212" y="663" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">198733</text>
+<path d="M328.54 658H471.94" stroke="#87b2b4" stroke-width="3"/>
+<rect x="323.54" y="653" width="10" height="10" fill="#315c9b"/>
+<circle cx="471.94" cy="658" r="6" fill="#00735e"/>
+<text x="751" y="663" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">+0.23%</text>
+<text x="884" y="663" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">18  /  17</text>
+<text x="1010" y="663" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<text x="212" y="695" fill="#122d31" font-size="16" font-weight="400" text-anchor="end">279523</text>
+<path d="M306.97 690H416.64" stroke="#87b2b4" stroke-width="3"/>
+<rect x="301.97" y="685" width="10" height="10" fill="#315c9b"/>
+<circle cx="416.64" cy="690" r="6" fill="#00735e"/>
+<text x="751" y="695" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">-0.11%</text>
+<text x="884" y="695" fill="#ac4128" font-size="16" font-weight="700" text-anchor="middle">27  /  28</text>
+<text x="1010" y="695" fill="#122d31" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<path d="M36 701H1040" stroke="#aabfb6"/>
+<rect x="36" y="723" width="11" height="11" fill="#315c9b"/>
+<text x="58" y="735" fill="#315c9b" font-size="16" font-weight="700" text-anchor="start">Fixed 25%</text>
+<circle cx="180" cy="729" r="6" fill="#00735e"/>
+<text x="196" y="735" fill="#00735e" font-size="16" font-weight="700" text-anchor="start">D15</text>
+<text x="254" y="735" fill="#ac4128" font-size="16" font-weight="700" text-anchor="start">One extra miss on seed 279523 exceeded the 0.5 percentage point limit.</text>
+<text x="36" y="767" fill="#122d31" font-size="16" font-weight="400" text-anchor="start">60 foreground jobs per mixed or noisy trace, 30 per render trace. Overruns include drain at 15,000 µJ/ms.</text>
+<text x="36" y="792" fill="#122d31" font-size="14" font-weight="400" text-anchor="start">D15-01/replay-1    /    Each credit is 64 KiB    /    Source files in results/validation — pairs.csv and runs.csv</text>
+</svg>

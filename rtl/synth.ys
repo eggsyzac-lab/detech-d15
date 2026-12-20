@@ -1,0 +1,4 @@
+read_verilog -sv rtl/d15_admit.sv
+synth -top d15_admit
+check -assert
+stat

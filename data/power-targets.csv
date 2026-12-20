@@ -1,0 +1,7 @@
+profile,cpu_W,gpu_W,ai_W,fabric_cache_io_W,dram_W,total_W,status
+quiet,2.50,2.00,0.25,1.75,1.50,8.00,target
+game,3.00,8.00,0.25,1.75,2.00,15.00,target
+render_gpu,2.00,9.00,0.25,1.75,2.00,15.00,target
+render_cpu,9.00,0.75,0.25,2.50,2.50,15.00,target
+decode,1.75,0.75,5.00,2.00,2.50,12.00,target
+mixed,3.00,6.50,1.50,1.75,2.25,15.00,target

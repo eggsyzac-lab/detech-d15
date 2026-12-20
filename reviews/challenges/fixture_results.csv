@@ -1,0 +1,14 @@
+case,policy,phase,D,fg_ready,ai_ready,grant,fg_served,ai_served,fg_left,ai_left,missed_now,energy_uJ
+overpredict,fixed,window,4,3,1,1,3,1,0,0,0,1008
+overpredict,floor,window,4,3,1,1,3,1,0,0,0,1008
+overpredict,d15,window,4,3,1,0,3,0,0,1,0,1000
+overpredict,d15,drain,0,0,1,1,0,1,0,0,0,1008
+accurate_light,fixed,window,3,3,1,1,3,1,0,0,0,1008
+accurate_light,floor,window,3,3,1,1,3,1,0,0,0,1008
+accurate_light,d15,window,3,3,1,1,3,1,0,0,0,1008
+accurate_heavy,fixed,window,4,4,1,1,3,1,1,0,1,1008
+accurate_heavy,fixed,drain,1,1,0,0,1,0,0,0,0,1000
+accurate_heavy,floor,window,4,4,1,1,3,1,1,0,1,1008
+accurate_heavy,floor,drain,1,1,0,0,1,0,0,0,0,1000
+accurate_heavy,d15,window,4,4,1,0,4,0,0,1,0,1000
+accurate_heavy,d15,drain,0,0,1,1,0,1,0,0,0,1008

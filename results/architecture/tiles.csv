@@ -1,0 +1,5 @@
+edge_px,samples,tiles_per_frame,double_buffer_B,remaining_B
+16,1,8160,4096,61440
+16,4,8160,16384,49152
+32,1,2040,16384,49152
+32,4,2040,65536,0

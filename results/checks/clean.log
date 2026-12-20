@@ -1,0 +1,126 @@
+D15-raw-logs.zip 90 4383750 e4cd71f8af9a720918c991dc7d37a6878ce09fa38c89d19fe79324a97236bdb2
+3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]
++ python -B -m unittest discover -s tests -v
+test_boundaries_idle_interruption_and_reset (test_controller.Controller.test_boundaries_idle_interruption_and_reset) ... ok
+test_enumerate_feasible (test_controller.Controller.test_enumerate_feasible) ... ok
+test_reject_malformed (test_controller.Controller.test_reject_malformed) ... ok
+test_seeded_stream (test_controller.Controller.test_seeded_stream) ... ok
+test_vectors_direct_and_legal_preambles (test_controller.Controller.test_vectors_direct_and_legal_preambles) ... ok
+test_credit_and_cache_units (test_physics.Physics.test_credit_and_cache_units) ... ok
+test_exact_step_and_cooling (test_physics.Physics.test_exact_step_and_cooling) ... ok
+test_power_sum_and_screen (test_physics.Physics.test_power_sum_and_screen) ... ok
+test_two_node_balance_stability_and_convergence (test_physics.Physics.test_two_node_balance_stability_and_convergence) ... ok
+test_export_portable_reproducible (test_sim.InputFormat.test_export_portable_reproducible) ... ok
+test_missing_or_malformed (test_sim.InputFormat.test_missing_or_malformed) ... ok
+test_backlog_carry_and_one_miss (test_sim.Service.test_backlog_carry_and_one_miss) ... ok
+test_clipped_queue_shortfall_and_fault (test_sim.Service.test_clipped_queue_shortfall_and_fault) ... ok
+test_conservation (test_sim.Service.test_conservation) ... ok
+test_no_lookahead (test_sim.Service.test_no_lookahead) ... ok
+test_phase_and_late_service (test_sim.Service.test_phase_and_late_service) ... ok
+test_shared_guards_and_policies (test_sim.Service.test_shared_guards_and_policies) ... ok
+test_stalls_and_overrun (test_sim.Service.test_stalls_and_overrun) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 4.120s
+
+OK
++ python -B -m unittest studies.test_monitor -v
+test_fifo_ties_split_and_bad_service (studies.test_monitor.MonitorTests.test_fifo_ties_split_and_bad_service) ... ok
+test_interrupted_denial_and_sticky_episode (studies.test_monitor.MonitorTests.test_interrupted_denial_and_sticky_episode) ... ok
+test_wait_behind_busy_job (studies.test_monitor.MonitorTests.test_wait_behind_busy_job) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
++ python -B -m d15 verify --vectors data/controller-vectors.csv
+PASS 20 vectors, direct and reachable, both models
++ python -B validation/freeze.py
+15 trace hashes checked. Manifest SHA-256 (LF) 7f032c9719072ec5c35fdf3800cae8a1f2e1b91cb6957c2b07ee56797b0cbe1b
++ python -B verification/mutations.py
+baseline PASS
+release_on_seven DETECTED test_boundaries_idle_interruption_and_reset, test_seeded_stream, test_vectors_direct_and_legal_preambles
+  AssertionError: seed=857345 step=6 fixed
+wrapped_deadline_difference DETECTED test_enumerate_feasible, test_seeded_stream, test_vectors_direct_and_legal_preambles
+  AssertionError: seed=857345 step=2374 fixed
++ python -B reviews/physics/check.py
+screen.csv 36 derived rows
+Power targets 6/6 and screen 36/36 verified. At or below 75 C: 19
+leakage.csv 9 derived rows
+modes.csv 8 derived rows
+bandwidth.csv 6 derived rows
+bounds.csv 19 derived rows
++ python -B -m d15 simulate --config configs/mixed.json --seed 42 --out results/mixed
+simulate seed 42: 1 synthetic inputs, 5 runs
++ python -B -m d15 dev --seed 42 --out results/dev
+dev seed 42: 17 synthetic inputs, 85 runs
++ python -B -m d15 sweep --seed 42 --out results/sweep
+sweep seed 42: 29 synthetic inputs, 145 runs
++ python -B studies/heldout.py --raw ../../outputs/D15-raw-logs.zip
+PASS 15 input digests, 75 logs and 95425 epochs
++ python -B studies/rail_audit.py
+PASS reconciled 5772 epochs and 5 totals
+D15 over cap 24 of which initially idle foreground 24
+Largest D15 overrun {'policy': 'd15', 'ms': 433, 'cap_uJ': 15000, 'forecast_uJ': 14998, 'actual_uJ': 15833, 'excess_uJ': 833, 'fg_error_uJ': 835, 'ai_error_uJ': 0, 'leak_error_uJ': 0, 'partial_fg': 167, 'ready_F': 0, 'predicted_D': 0, 'actual_A': 1354, 'forecast_S': 1302, 'grant': 1187, 'fg_served': 167, 'ai_served': 1187}
++ python -B studies/supervise.py --bundle results/mixed --out build
+bundle 5 runs, 17 job stall episodes
++ python -B studies/supervise.py --raw ../../outputs/D15-raw-logs.zip
+heldout 75 runs, 777 job stall episodes
++ python -B studies/supervise.py
+dev 85 runs, 1294 job stall episodes
+sweep 145 runs, 993 job stall episodes
++ python -B studies/headroom.py
+48 exploratory runs, guarded epochs over target 0
++ python -B studies/architecture.py
+PASS 18 cache simulations checked against reuse distance, 18 ceilings, 4 tile budgets
++ python -B reviews/physics/extension.py
+guard epochs max_A max_leak_underestimate_uJ peak_uJ max_fixed_uJ over_epochs
+0 37166 1354 1 15833 5867 368
+1 37985 1354 1 14990 5867 0
++ python -B -m reviews.challenges.check_pairs
+scenario policy misses window_overruns total_overruns stalls
+mixed fg 0 0 0 0
+mixed fixed 0 0 0 0
+mixed floor 0 93 93 0
+mixed d15 0 93 93 0
+render fg 0 0 0 0
+render fixed 8 0 0 0
+render floor 8 45 49 0
+render d15 2 48 52 0
+noisy fg 112 0 0 0
+noisy fixed 117 0 0 0
+noisy floor 118 7 7 0
+noisy d15 116 7 7 0
+scenario seed comparator four_pass idle_break_even_W
+mixed 174043 fixed 1 5.484201
+mixed 174043 floor 0 -
+mixed 256423 fixed 1 5.483888
+mixed 256423 floor 0 -
+mixed 39079 fixed 1 5.484134
+mixed 39079 floor 0 -
+mixed 62129 fixed 1 5.483925
+mixed 62129 floor 0 -
+mixed 93323 fixed 1 5.483165
+mixed 93323 floor 0 -
+noisy 198733 fixed 1 5.479894
+noisy 198733 floor 0 -
+noisy 279523 fixed 0 5.480104
+noisy 279523 floor 0 -
+noisy 51817 fixed 1 5.480205
+noisy 51817 floor 0 -
+noisy 82219 fixed 1 5.480243
+noisy 82219 floor 0 -
+noisy 99817 fixed 1 5.480461
+noisy 99817 floor 0 -
+render 180179 fixed 1 5.485061
+render 180179 floor 0 -
+render 267257 fixed 1 5.484745
+render 267257 floor 0 5.4725
+render 40193 fixed 1 5.485519
+render 40193 floor 0 -
+render 76417 fixed 1 5.484657
+render 76417 floor 0 -
+render 98981 fixed 1 5.48512
+render 98981 floor 0 -
++ python -B -m reviews.challenges.replay
+PASS clean recomputation: 34 files matched byte for byte

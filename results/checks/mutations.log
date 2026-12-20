@@ -1,0 +1,5 @@
+baseline PASS
+release_on_seven DETECTED test_boundaries_idle_interruption_and_reset, test_seeded_stream, test_vectors_direct_and_legal_preambles
+  AssertionError: seed=857345 step=6 fixed
+wrapped_deadline_difference DETECTED test_enumerate_feasible, test_seeded_stream, test_vectors_direct_and_legal_preambles
+  AssertionError: seed=857345 step=2374 fixed

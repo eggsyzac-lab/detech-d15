@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" font-family="Arial, sans-serif">
+<title>Rail energy to finish equal work</title><desc>Solid bars show the measurement window. Light extensions show drain. Totals are in joules.</desc>
+<rect width="960" height="520" fill="#f8faf7"/>
+<text x="32" y="44" font-size="26" text-anchor="start" font-weight="700" fill="#152f34">Rail energy to finish equal work</text>
+<text x="32" y="74" font-size="16" text-anchor="start" font-weight="400" fill="#152f34">Solid bars show the measurement window. Light extensions show drain. Totals are in joules.</text>
+<text x="32" y="500" font-size="14" text-anchor="start" font-weight="400" fill="#152f34">SIMULATION   /   D15-01/replay-1   /   mixed   /   seed 42   /   60 FG jobs per policy   /   metrics.csv + events.csv</text>
+<text x="32" y="116" font-size="16" text-anchor="start" font-weight="700" fill="#152f34">689,789 foreground + 470,458 optional credits per active policy</text>
+<text x="32" y="184" font-size="18" text-anchor="start" font-weight="700" fill="#2458ab">Fixed 25%</text>
+<rect x="151" y="160" width="618.00" height="34" fill="#2458ab" opacity="0.28"/>
+<rect x="151" y="160" width="391.02" height="34" fill="#2458ab" opacity="1"/>
+<text x="925" y="184" font-size="18" text-anchor="end" font-weight="700" fill="#152f34">16.948096 J</text>
+<text x="32" y="256" font-size="18" text-anchor="start" font-weight="700" fill="#a13821">Greedy</text>
+<rect x="151" y="232" width="463.64" height="34" fill="#a13821" opacity="0.28"/>
+<rect x="151" y="232" width="463.64" height="34" fill="#a13821" opacity="1"/>
+<text x="925" y="256" font-size="18" text-anchor="end" font-weight="700" fill="#152f34">12.714907 J</text>
+<text x="32" y="328" font-size="18" text-anchor="start" font-weight="700" fill="#824597">Floor</text>
+<rect x="151" y="304" width="463.64" height="34" fill="#824597" opacity="0.28"/>
+<rect x="151" y="304" width="463.64" height="34" fill="#824597" opacity="1"/>
+<text x="925" y="328" font-size="18" text-anchor="end" font-weight="700" fill="#152f34">12.714911 J</text>
+<text x="32" y="400" font-size="18" text-anchor="start" font-weight="700" fill="#006f57">D15</text>
+<rect x="151" y="376" width="463.64" height="34" fill="#006f57" opacity="0.28"/>
+<rect x="151" y="376" width="463.64" height="34" fill="#006f57" opacity="1"/>
+<text x="925" y="400" font-size="18" text-anchor="end" font-weight="700" fill="#152f34">12.714912 J</text>
+<text x="32" y="456" font-size="16" text-anchor="start" font-weight="400" fill="#152f34">All bars start at zero. FG-only excludes AI by design and cannot serve as an energy comparator.</text>
+</svg>

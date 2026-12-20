@@ -1,0 +1,5 @@
+read_verilog -formal -sv rtl/d15_admit.sv verification/formal.sv
+prep -top d15_formal -flatten
+chformal -lower
+opt
+sat -seq 2 -prove-asserts -verify -timeout 60 -show-ports

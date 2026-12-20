@@ -1,0 +1,41 @@
+# Evidence register
+
+Reviewed 18 December 2026. The links lead to external publications. Bracketed IDs throughout this project point here. D15 proposals and arithmetic are our own. Vendor descriptions, third-party measurements and simulation inputs have different scopes.
+
+- **A1** [Intel • Core Ultra 7 258V specifications](https://www.intel.com/content/www/us/en/products/sku/240957/intel-core-ultra-7-processor-258v-12m-cache-up-to-4-80-ghz/specifications.html) — Processor base and turbo limits, CPU configuration, memory and integrated GPU. Vendor ratings.
+- **A2** [Intel • Core Ultra 200V datasheet, vol. 1](https://cdrdv2-public.intel.com/829568/829568-004.pdf#page=145) — Rev. 004, May 2025, Table 54. Eight 16-bit LPDDR5X channels, 8,533 MT/s, 16 or 32 GB on package. A precedent only.
+- **A3** [AMD • Ryzen AI 9 HX 370 specifications](https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-9-hx-370.html) — Default and configurable thermal design power. Accounting differs across vendors.
+- **A4** [Notebookcheck • Zenbook S 14 UX5406 review](https://www.notebookcheck.net/Asus-Zenbook-S-14-UX5406-laptop-review-Excellent-everyday-laptop-with-Intel-Lunar-Lake.892978.0.html) — Standard mode limits, Blender 3.3 Classroom CPU, Cyberpunk 2077 presets, cooling and separate system power tests. One laptop.
+- **A5** [Notebookcheck • Lunar Lake CPU analysis](https://www.notebookcheck.net/Intel-Lunar-Lake-CPU-analysis-The-Core-Ultra-7-258V-s-multi-core-performance-is-disappointing-but-its-everyday-efficiency-is-good.893405.0.html) — Fixed-limit Cinebench 2024 multi-core table. Scores are workload-specific.
+- **A6** [Notebookcheck • Arc 140V graphics analysis](https://www.notebookcheck.net/Intel-Lunar-Lake-iGPU-analysis-Arc-Graphics-140V-is-faster-and-more-efficient-than-Radeon-890M.894167.0.html) — Time Spy Graphics fixed-limit comparison. Scores do not measure FPS or joules.
+- **A7** [Tang et al. • On-device GPU inference](https://openaccess.thecvf.com/content/CVPR2025W/EDGE/papers/Tang_Scaling_On-Device_GPU_Inference_for_Large_Generative_Models_CVPRW_2025_paper.pdf#page=8) — CVPR Workshops 2025, Scaling On-Device GPU Inference for Large Generative Models, Table 4. Different weights and runtime from our proposed Qwen test.
+- **B1** [TSMC • 3 nm logic](https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_3nm) — FinFET reference family. Foundry description does not provide an implementable design kit.
+- **B2** [TSMC • 2 nm logic](https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm) — Nanosheet reference family. No D15 scaling factor inferred.
+- **B3** [imec • Semi-damascene interconnects](https://www.imec-int.com/en/articles/semi-damascene-metallization-inflection-point-back-end-line-processing) — Cu interconnect scaling, resistance, air gaps and alternative metallization.
+- **B4** [imec • Two-dimensional channel materials](https://www.imec-int.com/en/articles/introducing-2d-material-based-devices-logic-scaling-roadmap) — Device integration, contacts and gate dielectrics. Research path only.
+- **B5** [Henkel • BERGQUIST HI FLOW THF 5000UT](https://next.henkel-adhesives.com/us/en/products/thermal-management-materials/central-pdp.html/bergquist-hi-flow-thf-5000ut/SAP_IB-124935.html) — Pressure-dependent thermal impedance. Vendor example. Check current data sheet and package constraints before selecting.
+- **B6** [Panasonic • PGS graphite sheets, p. 3](https://industrial.panasonic.com/cdbs/www-data/pdf/AYA0000/AYA0000C59.pdf#page=3) — In-plane conductivity, nominal thickness and electrical conductivity. Reference values only.
+- **B7** [Boyd • Heat sink fabrication guide, pp. 10–11](https://info.boydcorp.com/hubfs/Resources/Resource-Center/Boyd-Guide-to-Heat-Sink-Fabrications-2020-Technical-Paper.pdf#page=10) — Two-phase heat transport and fin integration. Does not specify laptop performance.
+- **B8** [Texas Instruments • Thermal metrics, SPRA953D](https://www.ti.com/lit/an/spra953d/spra953d.pdf) — Section 1. System dependence and limits of package junction-to-ambient metrics.
+- **C1** [Princeton • CMOS power tutorial](https://www.princeton.edu/~mrm/tutorial/hpca2001_tutorial.pdf#page=6) — Capacitive switching power and activity. Convention for counting transitions matters.
+- **C2** [Williams et al. • Roofline model](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S09/handouts/papers/RooflineVyNoYellow.pdf) — Throughput ceiling from operational intensity and sustainable memory bandwidth.
+- **C3** [Skadron et al. • Thermal RC control](https://www.cs.virginia.edu/~skadron/Papers/thermal_ct_hpca02.pdf) — Control-theoretic approach to localized thermal management. Our one-node example is a simplification.
+- **C4** [Stan et al. • HotSpot thermal model](https://www.cs.virginia.edu/~skadron/Papers/hotspot_mej.pdf) — Architecture-level resistance and capacitance network for blocks and package.
+- **C5** [UC Irvine • Co-Cap research report](https://cecs.uci.edu/files/2015/12/CECS-TR-15-05.pdf) — Cooperative CPU/GPU frequency control in mobile gaming. Prior work.
+- **C6** [DASH • Deadline-aware memory scheduling](https://users.ece.cmu.edu/~omutlu/pub/dash_deadline-aware-heterogeneous-memory-scheduler_taco16.pdf) — Deadline progress in heterogeneous memory systems. Prior work for the arbiter.
+- **C7** [Chen et al. • Eyeriss v2](https://arxiv.org/abs/1807.07928) — Data reuse, dataflow and network design. Does not validate a transformer tile.
+- **C8** [Qwen • 1.5B Instruct configuration](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/main/config.json) — Hidden width, layer count and attention head counts for the cache calculation.
+- **C9** [Qwen • Published GGUF files](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/main) — Rounded file size of the Q4_K_M release. Pin exact revision and SHA-256 for a real run.
+- **D1** [Microsoft • Windows 11 requirements](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements) — Minimum platform requirements. No certification assumed.
+- **D2** [Microsoft • Display driver roadmap](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/roadmap-for-developing-drivers-for-the-windows-vista-display-driver-mo) — WDDM user and kernel components, signing and testing.
+- **D3** [Microsoft • Arm emulation](https://learn.microsoft.com/en-us/windows/arm/apps-on-arm-x86-emulation) — User-mode scope. A kernel driver requires the right native architecture.
+- **D4** [Microsoft • Compute driver model](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/mcdm-architecture) — MCDM for compute-only devices. Separate from display support.
+- **D5** [Microsoft • Windows Hardware Lab Kit](https://learn.microsoft.com/en-us/windows-hardware/test/hlk/) — Windows hardware compatibility testing.
+- **D6** [Microsoft • Introduction to WinUSB](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/introduction-to-winusb-for-developers) — Possible transport for a suitable external prototype.
+- **D7** [Blender • Cycles GPU rendering](https://docs.blender.org/manual/en/5.1/render/cycles/gpu_rendering.html) — Version-specific supported computing backends and setup.
+- **D8** [ONNX Runtime • New execution provider](https://onnxruntime.ai/docs/execution-providers/add-execution-provider.html) — Integration work needed for custom acceleration.
+- **D9** [Intel • PresentMon](https://github.com/GameTechDev/PresentMon) — Windows frame capture and interpretation. Pin tool version and metric definitions.
+- **E1** [OpenROAD • Flow and supported platforms](https://github.com/The-OpenROAD-Project/OpenROAD) — Open physical-design flow. Platform libraries and constraints must be tracked.
+- **E2** [ASU • ASAP predictive design kit](https://asap.asu.edu/) — Academic, nonmanufacturable reference for relative comparisons.
+- **E3** [SkyWater • Open PDK status](https://skywater-pdk.readthedocs.io/en/main/status.html) — Experimental preview limitations.
+- **E4** [GitHub • Licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) — Public visibility and reuse permissions are separate decisions.

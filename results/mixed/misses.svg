@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" font-family="Arial, sans-serif">
+<title>Foreground misses and optional service</title><desc>AI service during 1,000 ms. Misses count late and unfinished jobs once. Concentric rings denote ties.</desc>
+<rect width="960" height="520" fill="#f8faf7"/>
+<text x="32" y="44" font-size="26" text-anchor="start" font-weight="700" fill="#152f34">Foreground misses and optional service</text>
+<text x="32" y="74" font-size="16" text-anchor="start" font-weight="400" fill="#152f34">AI service during 1,000 ms. Misses count late and unfinished jobs once. Concentric rings denote ties.</text>
+<text x="32" y="500" font-size="14" text-anchor="start" font-weight="400" fill="#152f34">SIMULATION   /   D15-01/replay-1   /   mixed   /   seed 42   /   60 FG jobs per policy   /   metrics.csv + events.csv</text>
+<text x="90" y="107" font-size="16" text-anchor="start" font-weight="700" fill="#62728a">FG only</text>
+<text x="255" y="107" font-size="16" text-anchor="start" font-weight="700" fill="#2458ab">Fixed 25%</text>
+<text x="420" y="107" font-size="16" text-anchor="start" font-weight="700" fill="#a13821">Greedy</text>
+<text x="585" y="107" font-size="16" text-anchor="start" font-weight="700" fill="#824597">Floor</text>
+<text x="750" y="107" font-size="16" text-anchor="start" font-weight="700" fill="#006f57">D15</text>
+<text x="90" y="140" font-size="15" text-anchor="start" font-weight="700" fill="#152f34">Foreground jobs missing deadline</text>
+<text x="504" y="458" font-size="16" text-anchor="middle" font-weight="400" fill="#152f34">AI credits served in the window</text>
+<path d="M90 394h820" stroke="#c5d4ce"/>
+<text x="78" y="399" font-size="14" text-anchor="end" font-weight="400" fill="#152f34">0</text>
+<text x="90" y="422" font-size="14" text-anchor="middle" font-weight="400" fill="#152f34">0</text>
+<path d="M90 348h820" stroke="#c5d4ce"/>
+<text x="78" y="353" font-size="14" text-anchor="end" font-weight="400" fill="#152f34">1</text>
+<text x="254" y="422" font-size="14" text-anchor="middle" font-weight="400" fill="#152f34">100,000</text>
+<path d="M90 302h820" stroke="#c5d4ce"/>
+<text x="78" y="307" font-size="14" text-anchor="end" font-weight="400" fill="#152f34">2</text>
+<text x="418" y="422" font-size="14" text-anchor="middle" font-weight="400" fill="#152f34">200,000</text>
+<path d="M90 256h820" stroke="#c5d4ce"/>
+<text x="78" y="261" font-size="14" text-anchor="end" font-weight="400" fill="#152f34">3</text>
+<text x="582" y="422" font-size="14" text-anchor="middle" font-weight="400" fill="#152f34">300,000</text>
+<path d="M90 210h820" stroke="#c5d4ce"/>
+<text x="78" y="215" font-size="14" text-anchor="end" font-weight="400" fill="#152f34">4</text>
+<text x="746" y="422" font-size="14" text-anchor="middle" font-weight="400" fill="#152f34">400,000</text>
+<path d="M90 164h820" stroke="#c5d4ce"/>
+<text x="78" y="169" font-size="14" text-anchor="end" font-weight="400" fill="#152f34">5</text>
+<text x="910" y="422" font-size="14" text-anchor="middle" font-weight="400" fill="#152f34">500,000</text>
+<circle cx="90.00" cy="394.00" r="5" fill="none" stroke="#62728a" stroke-width="3"><title>FG only · 0 credits · 0 misses</title></circle>
+<circle cx="454.36" cy="394.00" r="5" fill="none" stroke="#2458ab" stroke-width="3"><title>Fixed 25% · 222,173 credits · 0 misses</title></circle>
+<circle cx="861.55" cy="256.00" r="5" fill="none" stroke="#a13821" stroke-width="3"><title>Greedy · 470,458 credits · 3 misses</title></circle>
+<circle cx="861.55" cy="394.00" r="5" fill="none" stroke="#824597" stroke-width="3"><title>Floor · 470,458 credits · 0 misses</title></circle>
+<circle cx="861.55" cy="394.00" r="9" fill="none" stroke="#006f57" stroke-width="3"><title>D15 · 470,458 credits · 0 misses</title></circle>
+</svg>

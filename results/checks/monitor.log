@@ -1,0 +1,8 @@
+test_fifo_ties_split_and_bad_service (studies.test_monitor.MonitorTests.test_fifo_ties_split_and_bad_service) ... ok
+test_interrupted_denial_and_sticky_episode (studies.test_monitor.MonitorTests.test_interrupted_denial_and_sticky_episode) ... ok
+test_wait_behind_busy_job (studies.test_monitor.MonitorTests.test_wait_behind_busy_job) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

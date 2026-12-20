@@ -1,0 +1,2 @@
+PASS edges=10325 accepted=9545 reset=66 idle=714
+verification/tb_d15_admit.sv:71: $finish called at 103250 (1s)

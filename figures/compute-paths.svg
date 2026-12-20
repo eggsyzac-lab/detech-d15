@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="790" viewBox="0 0 520 395" role="img"><title>Proposed CPU, GPU, AI and memory data flow. Conceptual queue model only.</title>
+<rect x="0" y="0" width="520" height="395" fill="#122322"/>
+<text x="18" y="20" fill="#B8CBC3" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-weight="400" font-size="8.4">04   /   COMPUTE PATHS      +      PROPOSED QUEUE MODEL</text>
+<text x="92" y="47" fill="#F4F7F2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10">CPU   /   2 + 4 cores</text>
+<rect x="18" y="60" width="148" height="44" fill="#F4F7F2"/>
+<text x="92.0" y="80.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Work queues</text>
+<text x="92.0" y="94.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Main and workers</text>
+<polyline points="92,104 92,125" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<polyline points="89.90925108427736,121.58990191176198 92,125 94.09074891572264,121.58990191176197" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<rect x="18" y="125" width="148" height="44" fill="#F4F7F2"/>
+<text x="92.0" y="145.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Issue + execute</text>
+<text x="92.0" y="159.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Core service model</text>
+<polyline points="92,169 92,190" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<polyline points="89.90925108427736,186.58990191176198 92,190 94.09074891572264,186.58990191176198" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<rect x="18" y="190" width="148" height="44" fill="#F4F7F2"/>
+<text x="92.0" y="210.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">L1 / L2 caches</text>
+<text x="92.0" y="224.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Miss accounting</text>
+<polyline points="92,234 92,255" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<polyline points="89.90925108427736,251.58990191176198 92,255 94.09074891572264,251.58990191176198" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<rect x="18" y="255" width="148" height="44" fill="#F4F7F2"/>
+<text x="92.0" y="275.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Submit + fence</text>
+<text x="92.0" y="289.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Command buffers</text>
+<polyline points="92,299 92,320" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<polyline points="89.90925108427736,316.58990191176196 92,320 94.09074891572264,316.58990191176196" stroke="#F4F7F2" stroke-width="1.15" fill="none"/>
+<text x="260" y="47" fill="#87D9C0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10">GPU   /   8 groups</text>
+<rect x="186" y="60" width="148" height="44" fill="#87D9C0"/>
+<text x="260.0" y="80.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Command front end</text>
+<text x="260.0" y="94.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Graphics or compute</text>
+<polyline points="260,104 260,125" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<polyline points="257.90925108427734,121.58990191176198 260,125 262.09074891572266,121.58990191176197" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<rect x="186" y="125" width="148" height="44" fill="#87D9C0"/>
+<text x="260.0" y="145.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Work distribution</text>
+<text x="260.0" y="159.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Bin tiles or dispatch</text>
+<polyline points="260,169 260,190" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<polyline points="257.90925108427734,186.58990191176198 260,190 262.09074891572266,186.58990191176198" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<rect x="186" y="190" width="148" height="44" fill="#87D9C0"/>
+<text x="260.0" y="210.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Shader engines</text>
+<text x="260.0" y="224.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Lanes + local data</text>
+<polyline points="260,234 260,255" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<polyline points="257.90925108427734,251.58990191176198 260,255 262.09074891572266,251.58990191176198" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<rect x="186" y="255" width="148" height="44" fill="#87D9C0"/>
+<text x="260.0" y="275.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Resolve / store</text>
+<text x="260.0" y="289.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Results and depth</text>
+<polyline points="260,299 260,320" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<polyline points="257.90925108427734,316.58990191176196 260,320 262.09074891572266,316.58990191176196" stroke="#87D9C0" stroke-width="1.15" fill="none"/>
+<text x="428" y="47" fill="#CDF961" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10">AI   /   1 tile</text>
+<rect x="354" y="60" width="148" height="44" fill="#CDF961"/>
+<text x="428.0" y="80.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Job descriptors</text>
+<text x="428.0" y="94.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Bounded transfers</text>
+<polyline points="428,104 428,125" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<polyline points="425.90925108427734,121.58990191176198 428,125 430.09074891572266,121.58990191176197" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<rect x="354" y="125" width="148" height="44" fill="#CDF961"/>
+<text x="428.0" y="145.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Two SRAM banks</text>
+<text x="428.0" y="159.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Fill or consume</text>
+<polyline points="428,169 428,190" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<polyline points="425.90925108427734,186.58990191176198 428,190 430.09074891572266,186.58990191176198" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<rect x="354" y="190" width="148" height="44" fill="#CDF961"/>
+<text x="428.0" y="210.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">16 × 16 MACs</text>
+<text x="428.0" y="224.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">INT8 to INT32</text>
+<polyline points="428,234 428,255" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<polyline points="425.90925108427734,251.58990191176198 428,255 430.09074891572266,251.58990191176198" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<rect x="354" y="255" width="148" height="44" fill="#CDF961"/>
+<text x="428.0" y="275.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.2">Output queue</text>
+<text x="428.0" y="289.0" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="8.35">Write and signal</text>
+<polyline points="428,299 428,320" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<polyline points="425.90925108427734,316.58990191176196 428,320 430.09074891572266,316.58990191176196" stroke="#CDF961" stroke-width="1.15" fill="none"/>
+<rect x="18" y="320" width="484" height="35" fill="#F4F7F2"/>
+<text x="260" y="342" fill="#122322" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.6">Shared cache and memory service   /   D15-01 limits AI requests</text>
+<text x="260" y="378" fill="#B8CBC3" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="400" font-size="9">Arrows show task order. Reads, return paths and internal buses are omitted.</text>
+</svg>

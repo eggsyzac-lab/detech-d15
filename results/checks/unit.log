@@ -1,0 +1,23 @@
+test_boundaries_idle_interruption_and_reset (test_controller.Controller.test_boundaries_idle_interruption_and_reset) ... ok
+test_enumerate_feasible (test_controller.Controller.test_enumerate_feasible) ... ok
+test_reject_malformed (test_controller.Controller.test_reject_malformed) ... ok
+test_seeded_stream (test_controller.Controller.test_seeded_stream) ... ok
+test_vectors_direct_and_legal_preambles (test_controller.Controller.test_vectors_direct_and_legal_preambles) ... ok
+test_credit_and_cache_units (test_physics.Physics.test_credit_and_cache_units) ... ok
+test_exact_step_and_cooling (test_physics.Physics.test_exact_step_and_cooling) ... ok
+test_power_sum_and_screen (test_physics.Physics.test_power_sum_and_screen) ... ok
+test_two_node_balance_stability_and_convergence (test_physics.Physics.test_two_node_balance_stability_and_convergence) ... ok
+test_export_portable_reproducible (test_sim.InputFormat.test_export_portable_reproducible) ... ok
+test_missing_or_malformed (test_sim.InputFormat.test_missing_or_malformed) ... ok
+test_backlog_carry_and_one_miss (test_sim.Service.test_backlog_carry_and_one_miss) ... ok
+test_clipped_queue_shortfall_and_fault (test_sim.Service.test_clipped_queue_shortfall_and_fault) ... ok
+test_conservation (test_sim.Service.test_conservation) ... ok
+test_no_lookahead (test_sim.Service.test_no_lookahead) ... ok
+test_phase_and_late_service (test_sim.Service.test_phase_and_late_service) ... ok
+test_shared_guards_and_policies (test_sim.Service.test_shared_guards_and_policies) ... ok
+test_stalls_and_overrun (test_sim.Service.test_stalls_and_overrun) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.967s
+
+OK

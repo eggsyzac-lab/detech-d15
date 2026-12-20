@@ -1,0 +1,1 @@
+run_id,evidence_kind,revision,workload,asset_hash,tool_version,device_class,os_driver,profile,policy,seed,power_boundary,cap_W,ambient_C,duration_s,completed_work,work_unit,unfinished_work,p50_ms,p95_ms,p99_ms,miss_fraction,energy_J,joules_per_unit,max_junction_C,noise_dBA,quality_metric,notes
