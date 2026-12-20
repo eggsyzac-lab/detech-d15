@@ -1,5 +1,7 @@
 # DETECH D15
 
+[![Offline model tests](https://github.com/eggsyzac-lab/detech-d15/actions/workflows/offline.yml/badge.svg?branch=main)](https://github.com/eggsyzac-lab/detech-d15/actions/workflows/offline.yml)
+
 **Can background AI use spare memory bandwidth without delaying the foreground?**
 
 D15-01 is an experimental admission controller for a proposed 15 W laptop processor. This repository contains a working Python model, SystemVerilog circuit and independently checked synthetic replays. The CPU, GPU, AI engine and cooling assembly remain proposals.
@@ -46,7 +48,9 @@ python -B verification/job_check.py build/validation-raw/a
 
 Use a fresh path for `--keep`. The first example writes events, jobs, metrics, exact input, SVGs and a text summary. [Development](results/dev/README.md), [sweep](results/sweep/README.md) and [mixed example](results/mixed/README.md) include recorded outputs. The [frozen plan](reviews/PLAN.md) defines the tests. The original `stall` flag is queue-wide. Run the supervisor for job-level reporting.
 
-For optional circuit checks run `python -B rtl/check.py`. Install Icarus Verilog and Yosys separately. Check the log for skipped tools. On this host all 20 supplied vectors passed, 10,325 clock edges matched and one registered transition passed bounded formal checks. [HDL evidence](results/hdl/README.md) includes synthesis counts and limits.
+The [first public CI run](https://github.com/eggsyzac-lab/detech-d15/actions/runs/50599918388) passed all four Windows and Ubuntu jobs with Python 3.11 and 3.14. These jobs test the software, input hashes and example replay.
+
+For optional circuit checks run `python -B rtl/check.py`. Install Icarus Verilog and Yosys separately. Check the log for skipped tools. On the local research host all 20 supplied vectors passed, 10,325 clock edges matched and one registered transition passed bounded formal checks. [HDL evidence](results/hdl/README.md) includes synthesis counts and limits.
 
 ## Next experiment
 
